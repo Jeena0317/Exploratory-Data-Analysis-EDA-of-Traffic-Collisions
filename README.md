@@ -17,7 +17,7 @@ The goal is to understand traffic collision patterns, identify missing data, and
 4. **Analyzed Categorical Columns** for unique values
 5. **Visualized Data** using:
    - Collisions per month
-   - Correlation heatmap between numerical features
+   - Collisions per hour
 
 ## Libraries Used
 - pandas
